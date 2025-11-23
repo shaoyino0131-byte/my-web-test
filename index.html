@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的個人展示頁 | Antigravity Demo</title>
+    <meta name="description" content="這是一個使用 Antigravity 建立的現代化個人展示網頁。">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="logo">MyPortfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">首頁</a></li>
+            <li><a href="#about">關於我</a></li>
+            <li><a href="#skills">技能</a></li>
+            <li><a href="#contact" class="btn-primary">聯絡我</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <span class="badge">Hello, World!</span>
+                <h1>你好，我是 <span class="gradient-text">Antigravity User</span></h1>
+                <p>這是我與 AI 協作完成的第一個現代化網頁專案。探索無限可能，從這裡開始。</p>
+                <div class="cta-group">
+                    <button id="exploreBtn" class="btn-primary">探索更多 <i class="fas fa-arrow-right"></i></button>
+                    <button class="btn-secondary"><i class="fab fa-github"></i> GitHub</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glass-card float-animation">
+                    <i class="fas fa-code icon-large"></i>
+                    <h3>Web Design</h3>
+                    <p>Modern & Clean</p>
+                </div>
+                <div class="glass-card float-animation delay-1">
+                    <i class="fas fa-rocket icon-large"></i>
+                    <h3>Fast</h3>
+                    <p>Performance First</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section-padding">
+            <h2 class="section-title">關於這個專案</h2>
+            <div class="about-grid">
+                <div class="glass-panel">
+                    <i class="fas fa-robot"></i>
+                    <h3>AI 協作</h3>
+                    <p>透過 Antigravity 的強大能力，快速將想法轉化為程式碼。</p>
+                </div>
+                <div class="glass-panel">
+                    <i class="fas fa-palette"></i>
+                    <h3>現代設計</h3>
+                    <p>採用 Glassmorphism (玻璃擬態) 設計風格，呈現質感介面。</p>
+                </div>
+                <div class="glass-panel">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>完全響應式</h3>
+                    <p>無論在手機、平板或桌機上，都能完美呈現。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <p>&copy; 2024 Antigravity Demo Project. Made with <i class="fas fa-heart" style="color: #ff6b6b;"></i> & AI.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
